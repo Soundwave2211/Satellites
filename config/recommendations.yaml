@@ -1,0 +1,17 @@
+Battery:
+  - Inspect battery temperature trend.
+  - Check current draw and recent eclipse or charging cycle.
+  - Review EPS logs before commanding high-power payload modes.
+Communication system:
+  - Review packet loss windows and RSSI/SNR trend.
+  - Check antenna deployment, pointing, and ground-station pass log.
+ADCS / attitude control:
+  - Inspect gyro, magnetometer, reaction wheel, and recent manoeuvre commands.
+On-board computer:
+  - Inspect reset counters, watchdog events, storage health, and telemetry gaps.
+Thermal control:
+  - Compare thermal sensor trends against orbital day/night periods.
+Payload:
+  - Check payload power state, data volume, and thermal limits.
+Unknown subsystem:
+  - Review highest-scoring rows and compare with the last nominal pass.

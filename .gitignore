@@ -1,0 +1,44 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+
+# Environment and local runtime output
+.env
+*.local
+logs/
+reports/
+saved_models/
+backend/saved_models/
+backend/reports/
+backend/uploads/
+backend/data/uploads/
+backend/data/raw/custom_uploads/
+backend/data/processed/telemetry/
+backend/data/quality_reports/
+backend/data/processed/runtime/
+backend/*.sqlite3
+*.sqlite3
+
+# Large raw dataset archives stay local; commit lightweight CSV samples instead.
+data/raw/*.zip
+data/raw/*.tar
+data/raw/*.tar.gz
+data/raw/*.tgz
+data/raw/*.7z
+data/raw/*.parquet
+
+# OS/editor
+.DS_Store
+Thumbs.db

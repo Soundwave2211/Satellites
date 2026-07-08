@@ -1,0 +1,94 @@
+aliases:
+  timestamp:
+    - time
+    - timestamp
+    - date
+    - datetime
+    - utc
+    - gps_time
+  satellite_id:
+    - satellite
+    - sat_id
+    - spacecraft
+    - object_id
+    - norad
+    - channel
+  battery_voltage:
+    - vbat
+    - battery_v
+    - battvoltage
+    - batteryvoltage
+    - battery_voltage
+    - bus_v
+    - eps_voltage
+  battery_temperature:
+    - battery_temp
+    - batt_temp
+    - batterytemperature
+    - battery_thermal
+  temperature:
+    - temp
+    - temperature
+    - thermal
+    - degc
+    - celsius
+  voltage:
+    - volt
+    - voltage
+    - vbat
+    - bus_v
+  current:
+    - curr
+    - current
+    - amp
+    - draw
+  attitude:
+    - attitude
+    - gyro
+    - magnetometer
+    - mag
+    - quaternion
+    - roll
+    - pitch
+    - yaw
+    - adcs
+  packet:
+    - packet
+    - radio
+    - rssi
+    - snr
+    - signal
+    - loss
+    - link
+    - uplink
+    - downlink
+  orbital:
+    - period
+    - inclination
+    - apogee
+    - perigee
+    - raan
+    - eccentricity
+    - orbit
+  subsystem_label:
+    - subsystem
+    - affected_part
+    - component
+  anomaly_label:
+    - anomaly
+    - is_anomaly
+    - fault
+    - label
+    - target
+    - class
+  error_type:
+    - error_type
+    - fault_type
+    - anomaly_type
+    - failure
+    - diagnosis
+units:
+  temperature: celsius
+  voltage: volts
+  current: amps
+  signal_strength: dbm_or_db

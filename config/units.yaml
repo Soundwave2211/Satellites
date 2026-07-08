@@ -1,0 +1,12 @@
+defaults:
+  temperature: celsius
+  voltage: volts
+  current: amps
+  packet_loss: percent
+  signal_strength: dB or dBm
+  attitude_error: degrees
+  orbital_period: minutes
+conversions:
+  fahrenheit_to_celsius: "(value - 32) * 5 / 9"
+  millivolts_to_volts: "value / 1000"
+  milliamps_to_amps: "value / 1000"

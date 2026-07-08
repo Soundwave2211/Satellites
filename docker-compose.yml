@@ -1,0 +1,39 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.backend
+    env_file:
+      - backend/.env.example
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/data:/app/backend/data
+      - ./backend/saved_models:/app/backend/saved_models
+      - ./backend/reports:/app/backend/reports
+      - ./backend/logs:/app/backend/logs
+    depends_on:
+      - database
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - backend
+
+  database:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: satlog
+      POSTGRES_PASSWORD: satlog
+      POSTGRES_DB: satlog
+    ports:
+      - "5432:5432"
+    volumes:
+      - satlog-postgres:/var/lib/postgresql/data
+
+volumes:
+  satlog-postgres:

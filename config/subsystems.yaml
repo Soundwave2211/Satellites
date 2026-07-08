@@ -1,0 +1,50 @@
+profiles:
+  CubeSat:
+    expected_telemetry:
+      - battery_voltage
+      - battery_temperature
+      - current
+      - temperature
+      - rssi
+      - gyro
+    voltage_range: [6.0, 8.4]
+    temperature_range_c: [-20, 65]
+    supported_subsystems:
+      - Power system / EPS
+      - Battery
+      - Solar panels
+      - Thermal control
+      - ADCS / attitude control
+      - Communication system
+      - Payload
+      - On-board computer
+      - Ground link / packet reception
+  PocketQube:
+    expected_telemetry:
+      - battery_voltage
+      - battery_temperature
+      - current
+      - temperature
+      - rssi
+    voltage_range: [3.0, 8.4]
+    temperature_range_c: [-20, 70]
+    supported_subsystems:
+      - Power system / EPS
+      - Battery
+      - Solar panels
+      - Thermal control
+      - Communication system
+      - Payload
+      - On-board computer
+      - Ground link / packet reception
+  Custom:
+    expected_telemetry: []
+    voltage_range: null
+    temperature_range_c: null
+    supported_subsystems:
+      - Unknown subsystem
+custom_satellite:
+  channels: {}
+  thresholds: {}
+  subsystem_names: []
+  labels: {}

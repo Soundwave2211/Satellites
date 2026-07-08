@@ -1,0 +1,22 @@
+timestamp,satellite_id,battery_voltage,current_draw,battery_temperature,panel_voltage,packet_loss,signal_strength,gyro_x,gyro_y,cpu_reset_count,anomaly,error_type,subsystem
+2026-01-01T00:00:00Z,CUBESAT-DEMO,7.6,0.42,22.1,5.2,0.01,-71,0.01,0.02,0,0,normal,none
+2026-01-01T00:01:00Z,CUBESAT-DEMO,7.58,0.43,22.4,5.2,0.00,-70,0.01,0.02,0,0,normal,none
+2026-01-01T00:02:00Z,CUBESAT-DEMO,7.55,0.45,22.9,5.1,0.01,-72,0.02,0.01,0,0,normal,none
+2026-01-01T00:03:00Z,CUBESAT-DEMO,7.52,0.46,23.2,5.1,0.02,-73,0.02,0.02,0,0,normal,none
+2026-01-01T00:04:00Z,CUBESAT-DEMO,7.49,0.49,23.8,5.0,0.01,-71,0.01,0.01,0,0,normal,none
+2026-01-01T00:05:00Z,CUBESAT-DEMO,7.1,0.88,34.5,4.8,0.02,-74,0.03,0.02,0,1,battery thermal anomaly,Power system / EPS
+2026-01-01T00:06:00Z,CUBESAT-DEMO,6.92,1.12,39.6,4.7,0.03,-75,0.02,0.03,0,1,battery thermal anomaly,Power system / EPS
+2026-01-01T00:07:00Z,CUBESAT-DEMO,6.8,1.28,44.2,4.6,0.04,-76,0.02,0.02,0,1,battery thermal anomaly,Power system / EPS
+2026-01-01T00:08:00Z,CUBESAT-DEMO,7.0,0.97,38.8,4.7,0.03,-74,0.02,0.02,0,1,battery thermal anomaly,Power system / EPS
+2026-01-01T00:09:00Z,CUBESAT-DEMO,7.35,0.58,29.7,4.9,0.02,-73,0.01,0.02,0,0,normal,none
+2026-01-01T00:10:00Z,CUBESAT-DEMO,7.5,0.47,24.1,5.1,0.01,-72,0.01,0.02,0,0,normal,none
+2026-01-01T00:11:00Z,CUBESAT-DEMO,7.51,0.46,23.5,5.1,0.00,-71,0.02,0.01,0,0,normal,none
+2026-01-01T00:12:00Z,CUBESAT-DEMO,7.52,0.45,23.0,5.2,0.01,-70,0.01,0.01,0,0,normal,none
+2026-01-01T00:13:00Z,CUBESAT-DEMO,7.5,0.46,23.1,5.1,0.35,-91,0.02,0.02,0,1,communication anomaly,Communication system
+2026-01-01T00:14:00Z,CUBESAT-DEMO,7.48,0.46,23.3,5.1,0.42,-96,0.02,0.02,0,1,communication anomaly,Communication system
+2026-01-01T00:15:00Z,CUBESAT-DEMO,7.49,0.47,23.6,5.1,0.51,-101,0.02,0.03,0,1,communication anomaly,Communication system
+2026-01-01T00:16:00Z,CUBESAT-DEMO,7.51,0.47,23.2,5.1,0.03,-74,0.14,0.18,0,1,attitude control anomaly,ADCS / attitude control
+2026-01-01T00:17:00Z,CUBESAT-DEMO,7.5,0.48,23.4,5.1,0.02,-73,0.21,0.26,0,1,attitude control anomaly,ADCS / attitude control
+2026-01-01T00:18:00Z,CUBESAT-DEMO,7.49,0.48,23.5,5.0,0.02,-73,0.19,0.31,1,1,on-board computer anomaly,On-board computer
+2026-01-01T00:19:00Z,CUBESAT-DEMO,7.52,0.46,23.2,5.1,0.01,-72,0.02,0.02,0,0,normal,none
+

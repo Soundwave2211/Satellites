@@ -1,0 +1,17 @@
+SatLog Doctor Release Manifest
+
+This local repository build is configured as a download portal.
+
+Release channels to publish from CI:
+- Windows x64 .exe
+- Windows ARM64 .msix
+- Windows portable .zip
+- macOS Apple Silicon .dmg
+- macOS Intel .dmg
+- macOS Universal .pkg
+- Linux .deb
+- Linux .rpm
+- Linux AppImage
+- Docker Compose bundle
+
+Before public distribution, attach signed binaries from a trusted release pipeline.

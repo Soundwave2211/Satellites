@@ -1,0 +1,10 @@
+thresholds:
+  low: 0.40
+  medium: 0.55
+  high: 0.72
+  critical: 0.90
+labels:
+  Low: Monitor on next pass.
+  Medium: Engineering review recommended.
+  High: Prioritise subsystem investigation.
+  Critical: Immediate qualified mission review required.

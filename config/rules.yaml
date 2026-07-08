@@ -1,0 +1,38 @@
+rules:
+  - name: Battery thermal anomaly
+    subsystem: Power system / EPS
+    affected_part: Electrical Power System, battery module
+    severity: High
+    any_features: [battery, voltage, current, vbat, batt]
+    all_feature_groups: [thermal]
+    evidence: Battery or bus electrical values changed together with abnormal thermal readings.
+  - name: Communication or ground-link anomaly
+    subsystem: Communication system
+    affected_part: radio, antenna path, or ground link
+    severity: Medium
+    any_features: [packet, signal, rssi, snr, link, radio]
+    evidence: Packet or signal features were among the strongest abnormal values.
+  - name: Attitude control anomaly
+    subsystem: ADCS / attitude control
+    affected_part: ADCS sensors or attitude controller
+    severity: High
+    any_features: [gyro, mag, attitude, roll, pitch, yaw, wheel]
+    evidence: Attitude or orientation-related features drifted away from normal behaviour.
+  - name: On-board computer telemetry anomaly
+    subsystem: On-board computer
+    affected_part: flight computer or telemetry logger
+    severity: Medium
+    any_features: [cpu, reset, obc, reboot, memory, storage, gap]
+    evidence: Computer, reset, storage, or telemetry-gap indicators were abnormal.
+  - name: Payload anomaly
+    subsystem: Payload
+    affected_part: payload instrument or payload data path
+    severity: Medium
+    any_features: [payload, camera, instrument]
+    evidence: Payload-related telemetry contributed to the anomaly.
+unknown:
+  name: Unknown anomaly
+  subsystem: Unknown subsystem
+  affected_part: Unknown satellite part
+  severity: Medium
+  evidence: Model scores were abnormal, but feature patterns did not match a configured subsystem rule.

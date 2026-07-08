@@ -1,0 +1,16 @@
+[tool.black]
+line-length = 140
+target-version = ["py39"]
+
+[tool.isort]
+profile = "black"
+line_length = 140
+
+[tool.mypy]
+python_version = "3.9"
+ignore_missing_imports = true
+warn_unused_ignores = false
+check_untyped_defs = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

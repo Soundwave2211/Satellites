@@ -1,0 +1,16 @@
+SatLog Doctor Telemetry Extension Manifest
+
+Supported extension targets:
+- Yamcs telemetry bridge
+- OpenC3 COSMOS extension
+- NASA Open MCT panel
+- MQTT listener
+- Kafka/RabbitMQ ingestion workers
+- CSV watch-folder utility
+
+Extension contract:
+- Receive telemetry packets, decoded parameters, packet logs, or generated CSV/JSON rows.
+- Convert them into SatLog Doctor telemetry rows.
+- Send batches to POST /api/telemetry/ingest.
+
+This manifest is a local placeholder for packaged extension artifacts.
